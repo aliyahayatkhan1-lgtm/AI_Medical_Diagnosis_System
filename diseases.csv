@@ -1,0 +1,5 @@
+Disease,Symptoms,Doctor,Medicine,Description
+Flu,"Fever,Cough,Headache,Fatigue",General Physician,Paracetamol,Viral respiratory infection
+Migraine,"Headache,Nausea,Sensitivity to Light",Neurologist,Pain Reliever,Neurological headache disorder
+Diabetes,"Frequent Urination,Increased Thirst,Fatigue",Endocrinologist,Insulin,Blood sugar disorder
+COVID-19,"Fever,Cough,Loss of Taste,Breathing Difficulty",Pulmonologist,Consult Doctor,Respiratory infection
